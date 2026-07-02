@@ -22,7 +22,9 @@ public class CalculatePriceService {
                 .findFirst()
                 .orElseThrow(() -> new RuntimeException("Order type not found: " + order.getOrderType()));
 
-        return calculatePlanPrice.calculateDiscountPlan(totalPrice);
+        BigDecimal discountedPrice= calculatePlanPrice.calculateDiscountPlan(totalPrice);
+        System.out.println("Order type: " + calculatePlanPrice.getTypePlan() + ", Total price: " + totalPrice + ", Discounted price: " + discountedPrice);
+        return discountedPrice;
     }
 
 

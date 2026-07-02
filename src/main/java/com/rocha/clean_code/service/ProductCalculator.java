@@ -32,6 +32,7 @@ public class ProductCalculator {
             );
         }
 
+        System.out.println("Total price of products: " + total);
         return total;
     }
 

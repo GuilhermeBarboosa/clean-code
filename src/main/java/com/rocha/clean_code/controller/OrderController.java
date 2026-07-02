@@ -23,6 +23,4 @@ public class OrderController {
     public void createOrder(@RequestBody Order order) {
         this.orderService.process(order);
     }
-
-
 }

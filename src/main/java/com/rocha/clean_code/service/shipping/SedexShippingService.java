@@ -18,7 +18,7 @@ public class SedexShippingService implements ShippingInterface {
     }
 
     @Override
-    public String getTypeShipping() {
-        return String.valueOf(ShippingType.SEDEX);
+    public ShippingType getTypeShipping() {
+        return ShippingType.SEDEX;
     }
 }

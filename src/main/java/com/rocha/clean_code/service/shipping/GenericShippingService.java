@@ -1,5 +1,6 @@
 package com.rocha.clean_code.service.shipping;
 
+import com.rocha.clean_code.ENUM.ShippingType;
 import com.rocha.clean_code.interfaces.ShippingInterface;
 import org.springframework.stereotype.Service;
 
@@ -17,7 +18,7 @@ public class GenericShippingService implements ShippingInterface {
     }
 
     @Override
-    public String getTypeShipping() {
-        return "GENERIC";
+    public ShippingType getTypeShipping() {
+        return ShippingType.GENERIC;
     }
 }

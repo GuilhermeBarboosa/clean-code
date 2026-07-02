@@ -16,6 +16,7 @@ public class OrderService {
     private final CalculatePriceService calculatePriceService;
     private final ShippingCalculateService shippingCalculateService;
     private final OrderPersistenceService orderPersistenceService;
+
     public OrderService(OrderValidator orderValidator,
                         ProductCalculator productCalculator,
                         CalculatePriceService calculatePriceService,
@@ -37,6 +38,4 @@ public class OrderService {
 
         this.orderPersistenceService.persistOrder(order, totalPrice, totalShipping);
     }
-
-
 }

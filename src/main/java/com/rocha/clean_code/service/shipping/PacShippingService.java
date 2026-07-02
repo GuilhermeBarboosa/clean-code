@@ -18,7 +18,7 @@ public class PacShippingService implements ShippingInterface {
     }
 
     @Override
-    public String getTypeShipping() {
-        return String.valueOf(ShippingType.PAC);
+    public ShippingType getTypeShipping() {
+        return ShippingType.PAC;
     }
 }

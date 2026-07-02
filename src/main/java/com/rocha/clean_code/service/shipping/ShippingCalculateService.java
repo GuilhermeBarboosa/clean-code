@@ -23,6 +23,7 @@ public class ShippingCalculateService {
                 .filter(s -> Objects.equals(s.getTypeShipping(), order.getShippingType()))
                 .findFirst().orElse(new GenericShippingService());
 
+        System.out.println("Shipping type: " + shipping.getTypeShipping() + ", Total price: " + totalPrice + ", Shipping cost: " + shipping.calculateShipping(totalPrice));
         return shipping.calculateShipping(totalPrice);
     }
 
